@@ -6,7 +6,8 @@ GRGCreateReferenceSystemGRGFromAreaTestCase
 
 ## Test Case Description
 
-Test the GP Tool Military Tools (Toolbox) | Gridded Reference Graphic (Toolset) | CreateReferenceSystemGRGFromArea (Tools) 
+Test the GP Tool:
+Military Tools (Toolbox) | Gridded Reference Graphic (Toolset) | CreateReferenceSystemGRGFromArea (Tools) 
 
 ## Test Case Location
 
