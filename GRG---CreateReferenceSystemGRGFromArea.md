@@ -4,6 +4,10 @@
 
 GRGCreateReferenceSystemGRGFromAreaTestCase
 
+## Test Case Description
+
+Test the GP Tool Military Tools (Toolbox) | Gridded Reference Graphic (Toolset) | CreateReferenceSystemGRGFromArea (Tools) 
+
 ## Test Case Location
 
 https://github.com/Esri/military-tools-geoprocessing-toolbox/blob/dev/utils/test/grg_tests/GRGCreateReferenceSystemGRGFromAreaTestCase.py
@@ -142,3 +146,96 @@ Does the tool output match the expected value and is the output feature class cr
 Does the output grid feature class match the previous known good run dataset: 
 `military-tools-geoprocessing-toolbox\testdata\Results.gdb\Compare1000m`
 
+### Test 5
+
+#### Test Name 
+
+testCreateReferenceSystemGRGFromArea_100M
+
+#### Test Description
+
+Test of CreateReferenceSystemGRGFromArea with "100M_GRID" Option. Compares the tool output with a previous known good run of the tool.
+
+#### Example Test Command
+
+```
+grid_size = "100M_GRID"
+
+arcpy.CreateReferenceSystemGRGFromArea_mt(outgrg_100M,
+"MGRS",
+grid_size,
+outputGrid,
+"ALLOW_LARGE_GRIDS")
+```
+
+#### CHECKS
+
+##### Check 1
+
+Does the tool output match the expected value and is the output feature class created?
+ 
+##### Check 2
+
+Does the output grid feature class match the previous known good run dataset: 
+`military-tools-geoprocessing-toolbox\testdata\Results.gdb\Compare100m`
+
+### Test 6
+
+#### Test Name 
+
+testCreateReferenceSystemGRGFromArea_10M
+
+#### Test Description
+
+Test of CreateReferenceSystemGRGFromArea with "10M_GRID" Option. Compares the tool output with a previous known good run of the tool.
+
+#### Example Test Command
+
+```
+grid_size = "10M_GRID"
+
+arcpy.CreateReferenceSystemGRGFromArea_mt(outgrg_10M,
+"MGRS",
+grid_size,
+outputGrid,
+"ALLOW_LARGE_GRIDS")
+```
+
+#### CHECKS
+
+##### Check 1
+
+Does the tool output match the expected value and is the output feature class created?
+ 
+##### Check 2
+
+Does the output grid feature class match the previous known good run dataset: 
+`military-tools-geoprocessing-toolbox\testdata\Results.gdb\Compare10m`
+
+### Test 7
+
+#### Test Name 
+
+testCreateReferenceSystemGRGFromArea_10mNoLargeGrids
+
+#### Test Description
+
+Test of CreateReferenceSystemGRGFromArea with "10M_GRID" Option. Verifies that the tool raises an exception if the NO_LARGE_GRIDS option is used with this tool/setting.
+
+#### Example Test Command
+
+```
+grid_size = "10M_GRID"
+
+arcpy.CreateReferenceSystemGRGFromArea_mt(outgrg_10M,
+"MGRS",
+grid_size,
+outputGrid,
+"NO_LARGE_GRIDS")
+```
+
+#### CHECKS
+
+##### Check 1
+
+Does the tool raise an exception?
