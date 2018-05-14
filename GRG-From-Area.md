@@ -4,6 +4,11 @@
 
 GRGCreateGRGFromAreaTestCase
 
+## Test Case Description
+
+Test the GP Tool:
+Military Tools (Toolbox) | Gridded Reference Graphic (Toolset) | CreateGRGFromArea (Tool) 
+
 ## Test Case Location
 
 https://github.com/Esri/military-tools-geoprocessing-toolbox/blob/dev/utils/test/grg_tests/GRGCreateGRGFromAreaTestCase.py
