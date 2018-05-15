@@ -79,10 +79,10 @@ A basic test of CreateGRGFromPoint. Calls GRG with an input Point and checks tha
 
 ```
 pointInput = 'testdata\MilitaryToolsTestData.gdb\GRGCenterPoint'
-rows = 5
-cols = 10
+rows = 10
+cols = 20
 cellWidth = 100
-cellHeight = 100
+cellHeight = 200
 cellUnits = "Meters"
 labelStart = "Lower-Left"
 labelStyle = "Numeric"    # <---- Primary Test Parameter
