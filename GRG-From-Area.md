@@ -1,5 +1,4 @@
-## Test Case Location
-https://github.com/Esri/military-tools-geoprocessing-toolbox/blob/dev/utils/test/grg_tests/GRGCreateGRGFromAreaTestCase.py
+
 -----------------------------------------------------------------------------
 Tool Tested: GRG From Area
 Test Name: GRGCreateGRGFromAreaTestCase.testGRGAreaGRGSimple
@@ -23,7 +22,11 @@ Feature: Random cell width and height for GRG from Area
       Then we can test the perimeter of each polygon
 	  Then we can test numeric labels in the grid column against the oid column 
 ```
+## Test Case Location
+https://github.com/Esri/military-tools-geoprocessing-toolbox/blob/dev/utils/test/grg_tests/GRGCreateGRGFromAreaTestCase.py
+
 #### Future Test Ideas
 
-Add bad test case of using a line
-Randomly check for start points of labels and label types
+* Add bad test case of using a line
+* Check for random start points
+* Check for all label types
