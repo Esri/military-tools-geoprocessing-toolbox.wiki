@@ -2,7 +2,7 @@
 -----------------------------------------------------------------------------
 Tool Tested: GRG From Area
 Test Name: GRGCreateGRGFromAreaTestCase.testGRGAreaGRGSimple
-## Test Case Description
+### Test Case Description
 Feature: Simple Test for GRG from Area
 ```
   Scenario: Run a simple version of GRG from Area
@@ -15,6 +15,7 @@ Feature: Simple Test for GRG from Area
 Tool Tested: GRG From Area
 Test Name: GRGCreateGRGFromAreaTestCase.testGRGAreaGRG
 Feature: Random cell width and height for GRG from Area
+### Test Case Description
 ```
   Scenario: Run GRG from Area with random inputs for cell width and heights and numeric lables
      Given we run GRG from Area with random inputs for cell width and heights
@@ -22,7 +23,7 @@ Feature: Random cell width and height for GRG from Area
       Then we can test the perimeter of each polygon
 	  Then we can test numeric labels in the grid column against the oid column 
 ```
-## Test Case Location
+#### Test Case Location
 https://github.com/Esri/military-tools-geoprocessing-toolbox/blob/dev/utils/test/grg_tests/GRGCreateGRGFromAreaTestCase.py
 
 #### Future Test Ideas
