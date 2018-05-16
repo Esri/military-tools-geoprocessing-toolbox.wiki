@@ -12,10 +12,10 @@ Feature: Simple Test for GRG from Area
 	  Then we can test to see if the expected amount of features are created
 ```
 -----------------------------------------------------------------------------
-Tool Tested: GRG From Area
-Test Name: GRGCreateGRGFromAreaTestCase.testGRGAreaGRG
-Feature: Random cell width and height for GRG from Area
+
+
 ### Test Case Description
+Feature: Random cell width and height for GRG from Area
 ```
   Scenario: Run GRG from Area with random inputs for cell width and heights and numeric lables
      Given we run GRG from Area with random inputs for cell width and heights
