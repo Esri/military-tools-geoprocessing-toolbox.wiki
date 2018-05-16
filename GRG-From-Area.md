@@ -2,7 +2,7 @@
 -----------------------------------------------------------------------------
 Tool Tested: GRG From Area
 Test Name: GRGCreateGRGFromAreaTestCase.testGRGAreaGRGSimple
-### Test Case Description
+### Test #1 Case Description
 Feature: Simple Test for GRG from Area
 ```
   Scenario: Run a simple version of GRG from Area
@@ -14,7 +14,7 @@ Feature: Simple Test for GRG from Area
 -----------------------------------------------------------------------------
 
 
-### Test Case Description
+### Test #2 Case Description
 Feature: Random cell width and height for GRG from Area
 ```
   Scenario: Run GRG from Area with random inputs for cell width and heights and numeric lables
