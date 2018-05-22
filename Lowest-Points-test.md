@@ -29,8 +29,13 @@ Feature: Simple Test for Lowest Points no input area
 #### Test Case Location
 https://github.com/Esri/military-tools-geoprocessing-toolbox/blob/dev/utils/test/visibility_tests/LowestPointsTestCase.py
 
+#### Test Data Location
+https://github.com/Esri/military-tools-geoprocessing-toolbox/testdata/Elevation/Source
+
+
 #### Future Test Ideas
 
 * Check for input area not completely covered by DEM
 * Check for multiple input areas
 * Check for multiple input raster types
+* Check for input TIN rather than raster
